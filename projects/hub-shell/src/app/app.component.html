@@ -1,0 +1,29 @@
+<nav class="navbar navbar-expand navbar-dark bg-dark px-3 d-flex gap-3">
+  <a class="navbar-brand">Demo Shared Hub</a>
+
+  <ul class="navbar-nav me-auto">
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/orders">Orders</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/orders/demo">Orders Demo</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/profile">Profile</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/profile/demo">Profile Demo</a>
+    </li>
+  </ul>
+  <nav class="navbar navbar-dark bg-dark px-3">
+    <span class="navbar-brand">Demo Shared  Hub</span>
+  </nav>
+
+
+    <lib-button label="Shared Button (Shell)"></lib-button>
+
+</nav>
+
+<div class="container mt-3">
+  <router-outlet></router-outlet>
+</div>
